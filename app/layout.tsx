@@ -6,13 +6,13 @@ import './globals.css'
 // Fallback font stacks are configured in Tailwind and match browser defaults.
 const spaceGrotesk = {
   style: {
-    fontFamily: '"Space Grotesk", system-ui, sans-serif'
+    fontFamily: '"Outfit", "Plus Jakarta Sans", "Inter", system-ui, sans-serif'
   }
 }
 
 const manrope = {
   style: {
-    fontFamily: 'Manrope, system-ui, sans-serif'
+    fontFamily: '"Plus Jakarta Sans", "Inter", system-ui, sans-serif'
   }
 }
 
