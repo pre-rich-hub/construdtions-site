@@ -36,7 +36,7 @@ export default function FeaturedProjectsSection() {
       location: 'Berlin, Germany',
       category: 'Industrial',
       year: '2022',
-      image: 'https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1600&q=85',
+      image: 'https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=1600&q=85',
     },
     {
       id: 5,
@@ -123,14 +123,20 @@ export default function FeaturedProjectsSection() {
                 className={`group relative overflow-hidden rounded-sm shadow-sm hover:shadow-xl transition-all duration-300 ${config.colSpan}`}
               >
                 {/* Image */}
-                <div className="absolute inset-0">
-                  <Image
-                    src={project.image}
-                    alt={project.title}
-                    fill
-                    className="object-cover group-hover:scale-110 transition-transform duration-300"
-                    unoptimized
-                  />
+                <div className="absolute inset-0 bg-muted">
+                  {project.image ? (
+                    <Image
+                      src={project.image}
+                      alt={project.title}
+                      fill
+                      className="object-cover group-hover:scale-110 transition-transform duration-300"
+                      unoptimized
+                    />
+                  ) : (
+                    <div className="flex h-full items-center justify-center bg-muted text-muted-foreground text-sm font-medium">
+                      Image unavailable
+                    </div>
+                  )}
                 </div>
 
                 {/* Overlay */}

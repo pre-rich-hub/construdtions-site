@@ -1,20 +1,19 @@
 import type { Metadata } from 'next'
 import { Analytics } from '@vercel/analytics/next'
+import { Space_Grotesk, Manrope } from 'next/font/google'
 import './globals.css'
 
-// Mocked font styles to bypass build-time Google Fonts downloads in restricted networks.
-// Fallback font stacks are configured in Tailwind and match browser defaults.
-const spaceGrotesk = {
-  style: {
-    fontFamily: '"Outfit", "Plus Jakarta Sans", "Inter", system-ui, sans-serif'
-  }
-}
+const spaceGrotesk = Space_Grotesk({
+  subsets: ['latin'],
+  variable: '--font-display',
+  weight: ['400', '500', '600', '700'],
+})
 
-const manrope = {
-  style: {
-    fontFamily: '"Plus Jakarta Sans", "Inter", system-ui, sans-serif'
-  }
-}
+const manrope = Manrope({
+  subsets: ['latin'],
+  variable: '--font-sans',
+  weight: ['400', '500', '600', '700', '800'],
+})
 
 export const metadata: Metadata = {
   title: 'AtlasBuild Group - Global Construction & Engineering',
@@ -45,11 +44,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="bg-background" style={{
-      '--font-space-grotesk': spaceGrotesk.style.fontFamily,
-      '--font-manrope': manrope.style.fontFamily,
-    } as React.CSSProperties}>
-      <body className="font-sans antialiased">
+    <html lang="en" className="bg-background">
+      <body className={`${spaceGrotesk.variable} ${manrope.variable} font-sans antialiased`}>
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>

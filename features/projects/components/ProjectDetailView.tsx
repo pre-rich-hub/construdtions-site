@@ -21,12 +21,16 @@ export function ProjectDetailView({ project }: ProjectDetailViewProps) {
 
       {/* Hero Image */}
       <section className="px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
-          <img
-            src={project.image}
-            alt={project.title}
-            className="w-full rounded-xl object-cover h-96"
-          />
+        <div className="max-w-7xl mx-auto bg-muted rounded-xl overflow-hidden h-96 relative flex items-center justify-center">
+          {project.image ? (
+            <img
+              src={project.image}
+              alt={project.title}
+              className="w-full h-full object-cover"
+            />
+          ) : (
+            <span className="text-muted-foreground text-sm font-medium">Image unavailable</span>
+          )}
         </div>
       </section>
 
@@ -95,12 +99,16 @@ export function ProjectDetailView({ project }: ProjectDetailViewProps) {
                       return "md:col-span-3 h-64 md:h-[280px]"
                     }
                     return (
-                      <div key={i} className={`overflow-hidden rounded-lg ${getGalleryItemStyles(i)}`}>
-                        <img
-                          src={image}
-                          alt={`${project.title} - Image ${i + 1}`}
-                          className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                        />
+                      <div key={i} className={`overflow-hidden rounded-lg bg-muted flex items-center justify-center relative ${getGalleryItemStyles(i)}`}>
+                        {image ? (
+                          <img
+                            src={image}
+                            alt={`${project.title} - Image ${i + 1}`}
+                            className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                          />
+                        ) : (
+                          <span className="text-muted-foreground text-xs font-medium">Image unavailable</span>
+                        )}
                       </div>
                     )
                   })}

@@ -68,11 +68,17 @@ export function ProjectsGrid({ projects }: ProjectsGridProps) {
               <Link href={`/projects/${project.id}`} key={project.id} className={style.container}>
                 <div className="group cursor-pointer">
                   <div className={`relative overflow-hidden rounded-xl mb-4 bg-secondary ${style.imageWrapper}`}>
-                    <img
-                      src={project.image}
-                      alt={project.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
+                    {project.image ? (
+                      <img
+                        src={project.image}
+                        alt={project.title}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      />
+                    ) : (
+                      <div className="flex h-full items-center justify-center bg-muted text-muted-foreground text-sm">
+                        Image unavailable
+                      </div>
+                    )}
                     <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                   </div>
                   <div className="space-y-2">

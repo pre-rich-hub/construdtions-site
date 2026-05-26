@@ -14,11 +14,17 @@ export function ServicesGrid({ services }: ServicesGridProps) {
               <div className={`grid grid-cols-1 lg:grid-cols-2 gap-12 items-center ${index % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>
                 {/* Image */}
                 <div className={index % 2 === 1 ? 'lg:order-2' : ''}>
-                  <img
-                    src={service.image}
-                    alt={service.title}
-                    className="w-full rounded-xl object-cover h-96"
-                  />
+                  {service.image ? (
+                    <img
+                      src={service.image}
+                      alt={service.title}
+                      className="w-full rounded-xl object-cover h-96"
+                    />
+                  ) : (
+                    <div className="w-full rounded-xl bg-muted h-96 flex items-center justify-center text-muted-foreground text-sm font-medium">
+                      Image unavailable
+                    </div>
+                  )}
                 </div>
 
                 {/* Content */}

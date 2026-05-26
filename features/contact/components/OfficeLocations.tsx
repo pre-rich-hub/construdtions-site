@@ -6,13 +6,6 @@ interface OfficeLocationsProps {
 }
 
 export function OfficeLocations({ offices }: OfficeLocationsProps) {
-  const officeImages = [
-    'https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=600&q=80', // New York
-    'https://images.unsplash.com/photo-1507608869274-d3177c8bb4c7?auto=format&fit=crop&w=600&q=80', // Toronto
-    'https://images.unsplash.com/photo-1513635269975-59663e0ca1ad?auto=format&fit=crop&w=600&q=80', // London
-    'https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=600&q=80', // Singapore
-  ]
-
   return (
     <section className="relative py-20 px-4 sm:px-6 lg:px-8 isolate overflow-hidden bg-black text-white">
       {/* Background Image */}
@@ -35,13 +28,19 @@ export function OfficeLocations({ offices }: OfficeLocationsProps) {
             <div key={index} className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-sm overflow-hidden hover:shadow-md transition-shadow">
               {/* City Header Image */}
               <div className="relative w-full h-40 bg-secondary/50">
-                <Image
-                  src={officeImages[index] || officeImages[0]}
-                  alt={`${office.city} Office`}
-                  fill
-                  className="object-cover"
-                  unoptimized
-                />
+                {office.image ? (
+                  <Image
+                    src={office.image}
+                    alt={`${office.city} Office`}
+                    fill
+                    className="object-cover"
+                    unoptimized
+                  />
+                ) : (
+                  <div className="flex h-full items-center justify-center bg-muted text-muted-foreground text-xs">
+                    Image unavailable
+                  </div>
+                )}
               </div>
               <div className="p-6 text-center text-white">
                 <h3 className="text-lg font-display font-bold text-white mb-1">{office.city}</h3>

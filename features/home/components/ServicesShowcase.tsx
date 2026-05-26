@@ -7,42 +7,42 @@ export default function ServicesSection() {
       id: 1,
       title: 'Commercial Construction',
       description: 'Office towers, retail centers, and commercial complexes designed for modern business.',
-      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85',
+      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=85',
       icon: '01',
     },
     {
       id: 2,
       title: 'Residential Development',
       description: 'Premium residential projects from single-family homes to large-scale apartment complexes.',
-      image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85',
+      image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85',
       icon: '02',
     },
     {
       id: 3,
       title: 'Infrastructure & Civil Works',
       description: 'Roads, bridges, tunnels, and critical infrastructure projects that connect communities.',
-      image: 'https://images.unsplash.com/photo-1531157640771-60543fce1b43?auto=format&fit=crop&w=1200&q=85',
+      image: 'https://images.unsplash.com/photo-1531157640771-60543fce1b43?auto=format&fit=crop&w=1600&q=85',
       icon: '03',
     },
     {
       id: 4,
       title: 'Industrial Facilities',
       description: 'Manufacturing plants, warehouses, and specialized industrial structures built for efficiency.',
-      image: 'https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1200&q=85',
+      image: 'https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=1600&q=85',
       icon: '04',
     },
     {
       id: 5,
       title: 'Renovation & Modernization',
       description: 'Strategic renovations that preserve heritage while integrating modern systems and sustainability.',
-      image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=85',
+      image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1600&q=85',
       icon: '05',
     },
     {
       id: 6,
       title: 'Project Management',
       description: 'End-to-end project delivery with rigorous oversight, risk management, and stakeholder coordination.',
-      image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=85',
+      image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1600&q=85',
       icon: '06',
     },
   ]
@@ -81,13 +81,19 @@ export default function ServicesSection() {
             >
               {/* Image */}
               <div className="absolute inset-0 overflow-hidden">
-                <Image
-                  src={service.image}
-                  alt={service.title}
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
-                  unoptimized
-                />
+                {service.image ? (
+                  <Image
+                    src={service.image}
+                    alt={service.title}
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-300"
+                    unoptimized
+                  />
+                ) : (
+                  <div className="flex h-full items-center justify-center bg-muted text-muted-foreground text-sm font-medium">
+                    Image unavailable
+                  </div>
+                )}
                 {/* Dark Overlay */}
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
               </div>

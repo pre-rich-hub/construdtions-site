@@ -2,6 +2,7 @@ export interface OfficeLocation {
   city: string
   region: string
   address: string
+  image?: string
 }
 
 export interface ContactFormData {

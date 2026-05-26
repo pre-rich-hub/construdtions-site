@@ -3,6 +3,9 @@ import Link from 'next/link'
 import { Check } from 'lucide-react'
 
 export default function AboutPreviewSection() {
+  const mainImage = "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=85"
+  const subImage = "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=85"
+
   return (
     <section className="py-20 md:py-32 bg-background">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-10">
@@ -10,25 +13,33 @@ export default function AboutPreviewSection() {
           {/* Left: Image Collage */}
           <div className="relative w-full h-[480px] md:h-[560px]">
             {/* Main Large Image */}
-            <div className="relative w-[75%] h-[85%] rounded-sm overflow-hidden shadow-md">
-              <Image
-                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=85"
-                alt="Construction team collaboration"
-                fill
-                className="object-cover"
-                unoptimized
-              />
+            <div className="relative w-[75%] h-[85%] rounded-sm overflow-hidden bg-muted shadow-md flex items-center justify-center">
+              {mainImage ? (
+                <Image
+                  src={mainImage}
+                  alt="Construction team collaboration"
+                  fill
+                  className="object-cover"
+                  unoptimized
+                />
+              ) : (
+                <span className="text-muted-foreground text-sm font-medium">Image unavailable</span>
+              )}
             </div>
             
             {/* Small Overlapping Image */}
-            <div className="absolute bottom-0 right-[5%] w-[45%] h-[40%] rounded-sm overflow-hidden border-4 border-background shadow-lg z-10">
-              <Image
-                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=85"
-                alt="Modern commercial building"
-                fill
-                className="object-cover"
-                unoptimized
-              />
+            <div className="absolute bottom-0 right-[5%] w-[45%] h-[40%] rounded-sm overflow-hidden bg-muted border-4 border-background shadow-lg z-10 flex items-center justify-center">
+              {subImage ? (
+                <Image
+                  src={subImage}
+                  alt="Modern commercial building"
+                  fill
+                  className="object-cover"
+                  unoptimized
+                />
+              ) : (
+                <span className="text-muted-foreground text-xs font-medium">Image unavailable</span>
+              )}
             </div>
 
             {/* Stat Card Overlay */}
