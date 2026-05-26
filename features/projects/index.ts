@@ -1,0 +1,7 @@
+export * from './types'
+export * from './data'
+export * from './utils'
+export { ProjectsHero } from './components/ProjectsHero'
+export { ProjectsGrid } from './components/ProjectsGrid'
+export { ProjectsStats } from './components/ProjectsStats'
+export { ProjectDetailView } from './components/ProjectDetailView'
