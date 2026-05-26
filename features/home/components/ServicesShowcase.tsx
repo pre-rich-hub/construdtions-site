@@ -21,7 +21,7 @@ export default function ServicesSection() {
       id: 3,
       title: 'Infrastructure & Civil Works',
       description: 'Roads, bridges, tunnels, and critical infrastructure projects that connect communities.',
-      image: 'https://images.unsplash.com/photo-1531157640771-60543fce1b43?auto=format&fit=crop&w=1600&q=85',
+      image: 'https://images.unsplash.com/photo-1769940446112-141321193a0b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fEluZnJhc3RydWN0dXJlJTIwJTI2JTIwQ2l2aWwlMjBXb3Jrc3xlbnwwfHwwfHx8MA%3D%3D',
       icon: '03',
     },
     {

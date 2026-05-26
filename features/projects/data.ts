@@ -166,11 +166,11 @@ export const projectsData: Record<string, ProjectDetail> = {
     category: 'Infrastructure',
     value: '$380M',
     year: 2020,
-    image: 'https://images.unsplash.com/photo-1531157640771-60543fce1b43?auto=format&fit=crop&w=1600&q=85',
+    image: 'https://images.unsplash.com/photo-1529926691761-20fb82067c71?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8QnJpZGdlJTIwSW5mcmFzdHJ1Y3R1cmV8ZW58MHx8MHx8fDA%3D',
     description: 'A massive cable-stayed bridge infrastructure project designed to withstand high-velocity wind loads and major seismic activities.',
     details: { client: 'California DOT', duration: '50 months', team: '700+ professionals', status: 'Completed' },
     gallery: [
-      'https://images.unsplash.com/photo-1531157640771-60543fce1b43?auto=format&fit=crop&w=800&q=85',
+      'https://images.unsplash.com/photo-1536099629323-44806c1ea264?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8QnJpZGdlJTIwSW5mcmFzdHJ1Y3R1cmV8ZW58MHx8MHx8fDA%3D',
       'https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=800&q=85',
       'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=85',
     ],

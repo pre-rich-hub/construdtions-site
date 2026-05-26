@@ -28,7 +28,7 @@ export default function FeaturedProjectsSection() {
       location: 'Sydney, Australia',
       category: 'Infrastructure',
       year: '2022',
-      image: 'https://images.unsplash.com/photo-1531157640771-60543fce1b43?auto=format&fit=crop&w=1600&q=85',
+      image: 'https://media.istockphoto.com/id/2255396221/photo/suspension-bridge-over-harbor-city-skyline-view.webp?a=1&b=1&s=612x612&w=0&k=20&c=MF48xnNhjgd6wZVxE4z4xmeOH5uO9uvmAgufrp842yA=',
     },
     {
       id: 4,
