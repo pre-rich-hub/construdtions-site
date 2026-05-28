@@ -1,0 +1,17 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dark navy background with rounded corners -->
+  <rect width="180" height="180" rx="32" fill="#1C2B3A"/>
+
+  <!-- Hard hat dome -->
+  <path d="M45 102 C45 68, 65 44, 90 42 C115 44, 135 68, 135 102 Z" fill="#F59E0B"/>
+  <!-- Hard hat brim -->
+  <rect x="32" y="100" width="116" height="13" rx="5" fill="#F59E0B"/>
+  <!-- Hard hat vent lines -->
+  <path d="M82 44 L80 102" stroke="#1C2B3A" stroke-width="5" stroke-opacity="0.3"/>
+  <path d="M98 44 L100 102" stroke="#1C2B3A" stroke-width="5" stroke-opacity="0.3"/>
+  <!-- Hard hat top knob -->
+  <rect x="82" y="36" width="16" height="10" rx="3" fill="#F59E0B"/>
+
+  <!-- Letter A -->
+  <text x="90" y="148" font-family="Arial Black, Impact, Arial, sans-serif" font-weight="900" font-size="46" fill="#F59E0B" text-anchor="middle">A</text>
+</svg>
